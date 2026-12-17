@@ -151,3 +151,7 @@ details p { margin: 10px 0 2px; }
   .phone { width: min(270px, 74vw); }
   section { padding: 56px 0; }
 }
+
+/* app icon in hero */
+.appicon { width: 112px; height: 112px; border-radius: 26px; display: block; margin: 0 0 18px; box-shadow: 0 12px 30px rgba(0,0,0,.35); }
+@media (max-width: 640px) { .appicon { width: 88px; height: 88px; border-radius: 20px; } }
