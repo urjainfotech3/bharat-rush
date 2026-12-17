@@ -105,7 +105,7 @@ section { padding: 72px 0; }
 
 /* screenshot rail */
 .rail { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; scrollbar-width: thin; }
-.rail img { flex: 0 0 auto; width: 220px; aspect-ratio: 540 / 1000; object-fit: cover; border-radius: 20px; scroll-snap-align: center; border: 1px solid var(--line); }
+.rail img { flex: 0 0 auto; width: 220px; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; scroll-snap-align: center; border: 1px solid var(--line); }
 
 /* closing band */
 .band { background: linear-gradient(120deg, #2a1c4f, #5b2f62 60%, #8a3b5c); border-radius: 26px; padding: 40px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
