@@ -103,7 +103,11 @@ section { padding: 72px 0; }
 .feat p { margin: 6px 0 0; color: var(--muted); font-size: 15.5px; }
 .feat .hi { color: var(--sun); font-size: 15px; display: block; margin-top: 8px; }
 
-/* screenshot rail */
+/* screenshot grid: 4 per row on wide screens (2 rows), 2 per row on phones */
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.shots img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
+@media (max-width: 720px) { .shots { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+/* screenshot rail (old) */
 .rail { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; scrollbar-width: thin; }
 .rail img { flex: 0 0 auto; width: 220px; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; scroll-snap-align: center; border: 1px solid var(--line); }
 
